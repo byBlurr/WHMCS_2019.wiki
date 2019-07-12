@@ -10,6 +10,8 @@
 * [[AcceptQuote()]]
 * [[AddAnnouncement()]]
 * [[AddBannedIp()]]
+* [[AddBillableItem()]]
+* [[AddCancelRequest()]]
 * [[AddClient()]]
 * [[DomainWhoIs()]]
 * [[GetClients()]]
