@@ -1,0 +1,1 @@
+[Original API Wrapper (Outdated)](https://github.com/PedroCavaleiro/whmcs-api/)  |  [Official API References](https://developers.whmcs.com/api-reference)  |  [Download from NuGet](https://www.nuget.org/packages/WHMCS_2019/)  | [Support Development](http://donate.blurrdev.com/)
