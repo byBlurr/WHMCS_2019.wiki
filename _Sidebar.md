@@ -13,7 +13,7 @@
 * [[AddBillableItem()]]
 * [[AddCancelRequest()]]
 * [[AddClient()]]
-* [[]]
+* [[AddClientNote()]]
 * [[AddContact()]]
 * [[AddCredit()]]
 * [[AddInvoicePayment()]]
