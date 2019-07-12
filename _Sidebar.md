@@ -1,11 +1,11 @@
 ### Overview
 * [Getting Started]()
-* [Unsupported Actions]()
+* [Unsupported Uses]()
 
 ## Wrapper Functions
 * [MakeCall()]()
 
-## Supported Action Functions
+## Action Functions
 * [AcceptOrder()]()
 * [AcceptQuote()]()
 * [AddClient()]()
