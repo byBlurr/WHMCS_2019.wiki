@@ -1,5 +1,4 @@
 ### Overview
-* [[Getting Started]]
 * [[Text Tutorial]]
 * [[Unsupported Uses]]
 
