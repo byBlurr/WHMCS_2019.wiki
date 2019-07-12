@@ -8,6 +8,8 @@
 ### Action Functions
 * [[AcceptOrder()]]
 * [[AcceptQuote()]]
+* [[AddAnnouncement()]]
+* [[AddBannedIp()]]
 * [[AddClient()]]
 * [[DomainWhoIs()]]
 * [[GetClients()]]
