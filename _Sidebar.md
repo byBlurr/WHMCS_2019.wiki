@@ -7,4 +7,5 @@
 
 ## Supported Action Functions
 * [AcceptOrder()]()
-* [AcceptOrder()]()
+* [AcceptQuote()]()
+* [AddClient()]()
