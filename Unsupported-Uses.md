@@ -33,7 +33,7 @@ public void AddProjectMessage(int ProjectId, string Message)
         {"action", "AddProjectMessage"},
         {"projectid", ProjectId.ToString()},
         {"message", Message}
-    }
+    };
 
     JObject result = UnsupportedAction(data);
     Console.WriteLine("Result: {0}\nMessage: {1}, result["result"], result["message"]);
