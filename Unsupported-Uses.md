@@ -9,7 +9,7 @@ You can still use this library to call unsupported actions. I can not support yo
 
 **Example code for api call "AddProjectMessage"**
 ```csharp
-public void AddProjectMessage(int ProjectId, string Message)
+public string AddProjectMessage(int ProjectId, string Message)
 {
     NameValueCollection data = new NameValueCollection()
     {
