@@ -26,7 +26,7 @@ The function [[UnsupportedAction()]] helps you make api calls that are not suppo
 
 **Return:** JObject result
 
-Example code for api call "AddProjectMessage"
+**Example code for api call "AddProjectMessage"**
 ```csharp
 public void AddProjectMessage(int ProjectId, string Message)
 {
