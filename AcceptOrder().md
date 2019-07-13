@@ -6,8 +6,7 @@
 --------------------------------------------------------------------------
 
 ### Overview
-
-Accepts a pending order.
+Version 0.1.1+
 
 **Input Parameters:** 
 * int OrderId - The order id to be accepted.
