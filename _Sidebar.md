@@ -4,6 +4,7 @@
 
 ### Wrapper Functions
 * [[MakeCall()]]
+* [[MakeCallAsync()]]
 
 ### Action Functions
 * [[AcceptOrder()]]
@@ -17,6 +18,7 @@
 * [[AddContact()]]
 * [[AddCredit()]]
 * [[AddInvoicePayment()]]
+* [[AddInvoicePaymentAsync()]]
 * [[AddOrder()]]
 * [[AddProduct()]]
 * [[DomainWhoIs()]]
@@ -29,5 +31,10 @@
 * [[GetOrders()]]
 * [[GetTransactions()]]
 * [[ModuleChangePassword()]]
+* [[ModuleChangePasswordAsync()]]
 * [[ModuleCustomCommand()]]
+* [[ModuleCustomCommandAsync()]]
+* [[UnsupportedAction()]]
+* [[UpdateClientProduct()]]
+* [[UpdateClientProductAsync()]]
 * [[ValidateLogin()]]
