@@ -54,7 +54,7 @@ namespace WHMCS_Example
 {
     public partial class Example
     {
-        private async Task ExampleAddInvoiceAsyn(int invoiceId, string transactionId, string gateway)
+        private async Task ExampleAddInvoiceAsync(int invoiceId, string transactionId, string gateway)
         {
             try
             {
