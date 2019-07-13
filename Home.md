@@ -1,13 +1,13 @@
 Welcome to the WHMCS_2019 wiki!
 
 -----------------------------------------------------------------------------------
-
 ### Overview
 * [[Text Tutorial]]
 * [[Unsupported Uses]]
 
 ### Wrapper Functions
 * [[MakeCall()]]
+* [[MakeCallAsync()]]
 
 ### Action Functions
 * [[AcceptOrder()]]
@@ -21,6 +21,7 @@ Welcome to the WHMCS_2019 wiki!
 * [[AddContact()]]
 * [[AddCredit()]]
 * [[AddInvoicePayment()]]
+* [[AddInvoicePaymentAsync()]]
 * [[AddOrder()]]
 * [[AddProduct()]]
 * [[DomainWhoIs()]]
@@ -33,5 +34,10 @@ Welcome to the WHMCS_2019 wiki!
 * [[GetOrders()]]
 * [[GetTransactions()]]
 * [[ModuleChangePassword()]]
+* [[ModuleChangePasswordAsync()]]
 * [[ModuleCustomCommand()]]
+* [[ModuleCustomCommandAsync()]]
+* [[UnsupportedAction()]]
+* [[UpdateClientProduct()]]
+* [[UpdateClientProductAsync()]]
 * [[ValidateLogin()]]
