@@ -11,6 +11,8 @@
 ### Action Functions
 [[AcceptOrder()]]
 
+[[AcceptOrderAsync()]]
+
 [[AcceptQuote()]]
 
 [[AddAnnouncement()]]
