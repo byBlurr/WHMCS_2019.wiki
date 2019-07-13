@@ -1,6 +1,7 @@
 ### Contents
 * [Overview](#overview)
 * [Example Code](#example)
+* [[AcceptOrderAsync()]]
 
 --------------------------------------------------------------------------
 
@@ -18,15 +19,16 @@ Accepts a pending order.
 * bool AutoSetup = true - Send the request to the product module to activate the service. This can override the product configuration.
 * bool SendEmail = true - Send any automatic emails. This can be Product Welcome, Domain Renewal, Domain Transfer etc.
 
-**Process:** Will take the given information and accept the pending order.
+**Process:**
+* Makes an api call with the provided information and accepts the pending order or the id provided.
 
 **Returns:**
 * (Version 0.1.1 - Version 0.1.2) Returns a string result of the operation, success or error.
 * (Version 0.1.3+) Returns true if successful.
 
-**Possible Errors:** Order ID not found or Status not Pending.
-
-**Has an Async function:** As of Version 1.1.3, there will be AcceptOrderAsync()
+**Possible Errors:** 
+* Order ID not found.
+* Status not Pending.
 
 ### Example
 ```csharp
