@@ -36,6 +36,6 @@ public void AddProjectMessage(int ProjectId, string Message)
     };
 
     JObject result = UnsupportedAction(data);
-    Console.WriteLine("Result: {0}\nMessage: {1}, result["result"], result["message"]);
+    Console.WriteLine("Result: {0}\nMessage: {1}", result["result"], result["message"]);
 }
 ```
