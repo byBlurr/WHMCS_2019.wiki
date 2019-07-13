@@ -4,12 +4,15 @@
 * [Asynchronous Implementation](#asynchronous_implementation)
 
 --------------------------------------------------------------------------
+
 ### Installation
 - [Download NuGet Package](https://www.nuget.org/api/v2/package/WHMCS_2019/0.1.2)
 - [Guide on Installing Packages](https://docs.microsoft.com/en-us/nuget/tools/package-manager-ui)
 
 Please remember WHMCS_2019 is the package name, not WHMCS_API. WHMCS_API is the outdated version.
+
 --------------------------------------------------------------------------
+
 ### Normal Implementation
 ```csharp
 using System;
@@ -38,7 +41,9 @@ namespace WHMCS_Example
     }
 }
 ```
+
 --------------------------------------------------------------------------
+
 ### Asynchronous Implementation
 ```csharp
 using System;
